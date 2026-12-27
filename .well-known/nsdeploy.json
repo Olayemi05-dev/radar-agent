@@ -1,0 +1,1 @@
+{"name":"Radar Agent","networks":[{"front_man":"radar_front","manifest":"../agent-manifest.json","name":"radar_agent"}]}
